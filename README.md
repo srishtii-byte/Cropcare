@@ -269,5 +269,5 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 <div align="center">
-Made with 🌱 by <a href="https://github.com/srishtii-byte">srishtii-byte</a> · AgriTech Hackathon Project
+Made with 🌱 by <a href="https://github.com/srishtii-byte">srishtii-byte,Adibanocode,shrooty</a> · AgriTech Hackathon Project
 </div>
