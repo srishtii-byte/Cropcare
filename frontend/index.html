@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071510">
+  <meta name="description" content="CropCare AI helps identify possible crop leaf diseases and provides practical plant-care guidance.">
+  <title>CropCare AI | Intelligent Plant Health</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="navbar">
+    <a href="#" class="brand">
+      <span class="brand-icon">✳</span>
+      <span>CropCare<span class="brand-accent">.AI</span></span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#home">Overview</a>
+      <a href="#scanner">AI Scanner</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#history">Scan history</a>
+    </nav>
+
+    <div class="nav-actions">
+      <span class="system-status"><span class="status-dot"></span> <span id="systemStatusText">CHECKING MODEL</span></span>
+      <button class="language-btn" id="languageToggle" type="button">EN / HI</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> INTELLIGENT CROP MONITORING</div>
+
+        <h1>
+          Give your crops<br>
+          a <span class="gradient-text">healthier future.</span>
+        </h1>
+
+        <p class="hero-description">
+          Detect possible leaf diseases with AI. Get understandable results,
+          practical care suggestions and smarter ways to protect your plants.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#scanner" class="primary-button">
+            Start leaf scan <span>↗</span>
+          </a>
+          <a href="#how-it-works" class="secondary-link">Explore how it works ↓</a>
+        </div>
+
+        <div class="hero-trust">
+          <span class="trust-icon">✦</span>
+          <span>AI-assisted plant health insights</span>
+          <span class="trust-separator">•</span>
+          <span>Simple farmer-friendly guidance</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+
+        <div class="hero-image-frame">
+          <img
+            src="https://images.unsplash.com/photo-1592841200221-a6898f307baa?auto=format&fit=crop&w=1000&q=85"
+            alt="Healthy green tomato plant"
+          >
+          <div class="image-shade"></div>
+          <div class="scan-line"></div>
+        </div>
+
+        <div class="floating-card floating-top">
+          <span class="mini-icon">✳</span>
+          <div>
+            <strong>AI VISION</strong>
+            <small>Leaf pattern analysis</small>
+          </div>
+          <span class="live-dot"></span>
+        </div>
+
+        <div class="floating-card floating-bottom">
+          <div class="floating-score">01</div>
+          <div>
+            <strong>PLANT INTELLIGENCE</strong>
+            <small>Image-based assessment</small>
+          </div>
+        </div>
+
+        <div class="visual-coordinate">28.6139° N / 77.2090° E</div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-strip section-wrap">
+      <div class="stat-item">
+        <span class="stat-number">AI</span>
+        <span class="stat-label">Image analysis</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" id="modelClassCount">--</span>
+        <span class="stat-label">Trained model classes</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">24/7</span>
+        <span class="stat-label">Accessible anytime</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">01</span>
+        <span class="stat-label">Simple scan workflow</span>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-section section-wrap" id="how-it-works">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> SIMPLE PROCESS</div>
+          <h2>From leaf to <span class="gradient-text">insight.</span></h2>
+        </div>
+        <p>Three simple steps to get an AI-assisted view of your crop's leaf health.</p>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-number">01 / INPUT</span>
+          <div class="step-icon">↥</div>
+          <h3>Upload a leaf</h3>
+          <p>Choose a clear photo of the crop leaf you want to examine.</p>
+        </article>
+
+        <article class="step-card featured-step">
+          <span class="step-number">02 / ANALYSIS</span>
+          <div class="step-icon">⌁</div>
+          <h3>AI scans patterns</h3>
+          <p>Your trained model compares the image with its saved crop-disease classes.</p>
+        </article>
+
+        <article class="step-card">
+          <span class="step-number">03 / GUIDANCE</span>
+          <div class="step-icon">✳</div>
+          <h3>Get an action plan</h3>
+          <p>Review the likely result, symptoms and suggested plant-care steps.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SCANNER -->
+    <section class="scanner-section section-wrap" id="scanner">
+      <div class="section-heading scanner-heading">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> CROPCARE VISION ENGINE</div>
+          <h2>AI leaf <span class="gradient-text">scanner.</span></h2>
+        </div>
+        <div class="model-status" id="modelStatus">
+          <span class="status-dot"></span>
+          <span id="modelStatusText">CONNECTING TO MODEL...</span>
+        </div>
+      </div>
+
+      <div class="scanner-layout">
+        <div class="scanner-panel glass-card">
+          <div class="panel-topline">
+            <span>01 — IMAGE INPUT</span>
+            <span class="panel-tag">IMAGE ANALYSIS</span>
+          </div>
+
+          <div class="voice-panel">
+            <div class="voice-info">
+              <span class="voice-icon">🎙️</span>
+              <div>
+                <h3>CropCare Voice Assistant</h3>
+                <p id="voiceStatus">Tap the microphone and speak a command</p>
+              </div>
+            </div>
+            <button type="button" id="voiceButton" class="voice-button">
+              <span id="micIcon">🎤</span>
+              <span id="voiceButtonText">Start Listening</span>
+            </button>
+            <button type="button" id="speakResultButton" class="speak-button">🔊 Read AI Report</button>
+            <label class="auto-speak-option">
+              <input type="checkbox" id="autoSpeakToggle">
+              Automatically speak diagnosis after scanning
+            </label>
+          </div>
+
+          <div class="upload-area" id="dropArea">
+            <input type="file" id="imageUpload" accept="image/*" hidden>
+
+            <div class="upload-content" id="uploadContent">
+              <div class="upload-symbol">↥</div>
+              <h3>Drop your leaf image here</h3>
+              <p>or choose an image from your device</p>
+              <button class="outline-button" id="chooseImage" type="button">Browse image</button>
+              <span class="file-note">JPG, PNG or WebP · Maximum 10 MB</span>
+            </div>
+
+            <img id="preview" class="image-preview" alt="Selected leaf preview" hidden>
+            <button id="removeImage" class="remove-image" type="button" hidden aria-label="Remove selected image">×</button>
+          </div>
+
+          <div class="photo-tips">
+            <span class="tips-icon">◎</span>
+            <div>
+              <strong>For a better scan</strong>
+              <p>Use a focused photo, good lighting and a single visible leaf. Avoid blurry or heavily shadowed images.</p>
+            </div>
+          </div>
+
+          <button class="primary-button scan-button" id="predictButton" type="button" disabled>
+            <span>Analyze leaf with AI</span>
+            <span>↗</span>
+          </button>
+
+          <p class="input-message" id="inputMessage" role="status">
+            Select a leaf image to begin.
+          </p>
+        </div>
+
+        <div class="result-panel glass-card" id="results">
+          <div class="panel-topline">
+            <span>02 — AI DIAGNOSTIC REPORT</span>
+            <span class="panel-tag">LIVE OUTPUT</span>
+          </div>
+
+          <div class="empty-result" id="emptyResult">
+            <div class="empty-orbit">
+              <div class="empty-leaf">✳</div>
+            </div>
+            <h3>Awaiting leaf data</h3>
+            <p>Your analysis report will appear here after the scan.</p>
+            <div class="empty-indicator"><span></span> READY FOR INPUT</div>
+          </div>
+
+          <div id="resultContent" hidden>
+            <div class="result-top">
+              <div>
+                <span class="result-label">MOST LIKELY MODEL CLASS</span>
+                <h3 id="diseaseName">Disease result</h3>
+              </div>
+              <span class="result-badge" id="resultBadge">ANALYZED</span>
+            </div>
+
+            <p class="result-description" id="resultDescription"></p>
+
+            <div class="confidence-block">
+              <div class="confidence-heading">
+                <span>MODEL CONFIDENCE SCORE</span>
+                <strong id="confidenceText">0%</strong>
+              </div>
+              <div class="confidence-track">
+                <div class="confidence-fill" id="confidenceBar"></div>
+              </div>
+              <small>This is the model's prediction score, not a guarantee of diagnostic accuracy.</small>
+            </div>
+
+            <div class="prediction-list">
+              <div class="subheading-row">
+                <span>OTHER MODEL PREDICTIONS</span>
+                <span>TOP 3</span>
+              </div>
+              <div id="topPredictions"></div>
+            </div>
+
+            <div class="report-footnote" id="reportNote"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACTION PLAN -->
+      <div class="action-section" id="actionPlanSection" hidden>
+        <div class="action-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> RECOMMENDED NEXT STEPS</div>
+            <h2>Your plant care <span class="gradient-text">plan.</span></h2>
+          </div>
+          <span class="action-tag">CARE GUIDE</span>
+        </div>
+
+        <div class="action-grid">
+          <article class="action-card">
+            <span class="action-number">01</span>
+            <div class="action-icon">⌕</div>
+            <h3>Symptoms</h3>
+            <p id="symptomsText"></p>
+          </article>
+
+          <article class="action-card">
+            <span class="action-number">02</span>
+            <div class="action-icon">✳</div>
+            <h3>Suggested care</h3>
+            <p id="treatmentText"></p>
+          </article>
+
+          <article class="action-card">
+            <span class="action-number">03</span>
+            <div class="action-icon">↗</div>
+            <h3>Prevention</h3>
+            <p id="preventionText"></p>
+          </article>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <span>ⓘ</span>
+        <p><strong>Important:</strong> CropCare AI provides an experimental, image-based suggestion. Lighting, image quality and model training affect results. Confirm uncertain cases with a local agricultural expert before applying treatments.</p>
+      </div>
+    </section>
+
+    <!-- HISTORY -->
+    <section class="history-section section-wrap" id="history">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow"><span class="eyebrow-line"></span> YOUR ACTIVITY</div>
+          <h2>Recent <span class="gradient-text">scans.</span></h2>
+        </div>
+        <button class="text-button" id="clearHistory" type="button">Clear history ×</button>
+      </div>
+
+      <div class="history-panel glass-card">
+        <div class="history-toolbar">
+          <span>SCAN RECORDS</span>
+          <span id="historyCount">0 RECORDS</span>
+        </div>
+        <div id="historyList" class="history-list">
+          <div class="history-empty">No scans yet. Your completed scans will appear here.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <span class="brand-icon">✳</span>
+      <strong>CropCare<span class="brand-accent">.AI</span></strong>
+    </div>
+    <p>Smarter insights for healthier crops.</p>
+    <span class="footer-note">AI-ASSISTED CROP HEALTH · HACKATHON PROJECT</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
